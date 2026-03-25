@@ -1,183 +1,402 @@
-<!DOCTYPE HTML>
-<!--
-	Solid State by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-	<head>
-		<title>Solid State by HTML5 UP</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	</head>
-	<body class="is-preload">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ministry Bits – Tech &amp; Faith Podcast</title>
+  <meta name="description" content="Ministry Bits is a podcast exploring the intersection of technology and ministry." />
 
-		<!-- Page Wrapper -->
-			<div id="page-wrapper">
+  <!-- Bootstrap 5 -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+    crossorigin="anonymous"
+  />
+  <!-- Bootstrap Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+  />
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
 
-				<!-- Header -->
-					<header id="header" class="alt">
-						<h1><a href="index.html">Solid State</a></h1>
-						<nav>
-							<a href="#menu">Menu</a>
-						</nav>
-					</header>
+  <!-- Custom styles -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="80">
 
-				<!-- Menu -->
-					<nav id="menu">
-						<div class="inner">
-							<h2>Menu</h2>
-							<ul class="links">
-								<li><a href="index.html">Home</a></li>
-								<li><a href="generic.html">Generic</a></li>
-								<li><a href="elements.html">Elements</a></li>
-								<li><a href="#">Log In</a></li>
-								<li><a href="#">Sign Up</a></li>
-							</ul>
-							<a href="#" class="close">Close</a>
-						</div>
-					</nav>
+  <!-- ── Navbar ──────────────────────────── -->
+  <nav id="mainNav" class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#hero">Ministry<span>Bits</span></a>
+      <button
+        class="navbar-toggler border-0"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navMenu"
+        aria-controls="navMenu"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <i class="bi bi-list text-white fs-4"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#episodes">Episodes</a></li>
+          <li class="nav-item"><a class="nav-link" href="#subscribe">Subscribe</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
 
-				<!-- Banner -->
-					<section id="banner">
-						<div class="inner">
-							<div class="logo"><span class="icon fa-gem"></span></div>
-							<h2>Chad Landman</h2>
-							<p>Another free + fully responsive site template by <a href="http://html5up.net">HTML5 UP</a></p>
-						</div>
-					</section>
+  <!-- ── Hero ───────────────────────────── -->
+  <section id="hero">
+    <div class="container">
+      <div class="row align-items-center gy-5">
 
-				<!-- Wrapper -->
-					<section id="wrapper">
+        <!-- Copy -->
+        <div class="col-lg-6">
+          <div class="hero-tag">New episodes every week</div>
+          <h1>
+            Where <span class="highlight">Technology</span><br />
+            Meets <span class="highlight">Ministry</span>
+          </h1>
+          <p class="lead mt-3 mb-4">
+            Ministry Bits unpacks the tools, trends, and ideas helping faith communities
+            thrive in a digital world — no jargon required.
+          </p>
+          <div class="d-flex flex-wrap gap-3">
+            <a href="#episodes" class="btn btn-primary-mb">
+              <i class="bi bi-play-circle me-2"></i>Latest Episodes
+            </a>
+            <a href="#subscribe" class="btn btn-outline-mb">
+              <i class="bi bi-rss me-2"></i>Subscribe
+            </a>
+          </div>
+        </div>
 
-						<!-- One -->
-							<section id="one" class="wrapper spotlight style1">
-								<div class="inner">
-									<a href="#" class="image"><img src="images/pic01.jpg" alt="" /></a>
-									<div class="content">
-										<h2 class="major">Magna arcu feugiat</h2>
-										<p>Lorem ipsum dolor sit amet, etiam lorem adipiscing elit. Cras turpis ante, nullam sit amet turpis non, sollicitudin posuere urna. Mauris id tellus arcu. Nunc vehicula id nulla dignissim dapibus. Nullam ultrices, neque et faucibus viverra, ex nulla cursus.</p>
-										<a href="#" class="special">Learn more</a>
-									</div>
-								</div>
-							</section>
+        <!-- Art -->
+        <div class="col-lg-6 text-center">
+          <img
+            src="images/podcast-cover.jpg"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            alt="Ministry Bits podcast cover art"
+            class="hero-art img-fluid"
+          />
+          <!-- Fallback placeholder -->
+          <div
+            class="hero-art mx-auto"
+            style="
+              display: none;
+              width: 320px;
+              height: 320px;
+              background: linear-gradient(135deg, #6c63ff, #a78bfa);
+              align-items: center;
+              justify-content: center;
+              flex-direction: column;
+              gap: 0.5rem;
+            "
+          >
+            <i class="bi bi-mic-fill text-white" style="font-size: 5rem;"></i>
+            <span class="text-white fw-bold fs-4">Ministry Bits</span>
+          </div>
+        </div>
 
-						<!-- Two -->
-							<section id="two" class="wrapper alt spotlight style2">
-								<div class="inner">
-									<a href="#" class="image"><img src="images/pic02.jpg" alt="" /></a>
-									<div class="content">
-										<h2 class="major">Tempus adipiscing</h2>
-										<p>Lorem ipsum dolor sit amet, etiam lorem adipiscing elit. Cras turpis ante, nullam sit amet turpis non, sollicitudin posuere urna. Mauris id tellus arcu. Nunc vehicula id nulla dignissim dapibus. Nullam ultrices, neque et faucibus viverra, ex nulla cursus.</p>
-										<a href="#" class="special">Learn more</a>
-									</div>
-								</div>
-							</section>
+      </div>
+    </div>
+  </section>
 
-						<!-- Three -->
-							<section id="three" class="wrapper spotlight style3">
-								<div class="inner">
-									<a href="#" class="image"><img src="images/pic03.jpg" alt="" /></a>
-									<div class="content">
-										<h2 class="major">Nullam dignissim</h2>
-										<p>Lorem ipsum dolor sit amet, etiam lorem adipiscing elit. Cras turpis ante, nullam sit amet turpis non, sollicitudin posuere urna. Mauris id tellus arcu. Nunc vehicula id nulla dignissim dapibus. Nullam ultrices, neque et faucibus viverra, ex nulla cursus.</p>
-										<a href="#" class="special">Learn more</a>
-									</div>
-								</div>
-							</section>
+  <!-- ── About ──────────────────────────── -->
+  <section id="about">
+    <div class="container">
 
-						<!-- Four -->
-							<section id="four" class="wrapper alt style1">
-								<div class="inner">
-									<h2 class="major">Vitae phasellus</h2>
-									<p>Cras mattis ante fermentum, malesuada neque vitae, eleifend erat. Phasellus non pulvinar erat. Fusce tincidunt, nisl eget mattis egestas, purus ipsum consequat orci, sit amet lobortis lorem lacus in tellus. Sed ac elementum arcu. Quisque placerat auctor laoreet.</p>
-									<section class="features">
-										<article>
-											<a href="#" class="image"><img src="images/pic04.jpg" alt="" /></a>
-											<h3 class="major">Sed feugiat lorem</h3>
-											<p>Lorem ipsum dolor sit amet, consectetur adipiscing vehicula id nulla dignissim dapibus ultrices.</p>
-											<a href="#" class="special">Learn more</a>
-										</article>
-										<article>
-											<a href="#" class="image"><img src="images/pic05.jpg" alt="" /></a>
-											<h3 class="major">Nisl placerat</h3>
-											<p>Lorem ipsum dolor sit amet, consectetur adipiscing vehicula id nulla dignissim dapibus ultrices.</p>
-											<a href="#" class="special">Learn more</a>
-										</article>
-										<article>
-											<a href="#" class="image"><img src="images/pic06.jpg" alt="" /></a>
-											<h3 class="major">Ante fermentum</h3>
-											<p>Lorem ipsum dolor sit amet, consectetur adipiscing vehicula id nulla dignissim dapibus ultrices.</p>
-											<a href="#" class="special">Learn more</a>
-										</article>
-										<article>
-											<a href="#" class="image"><img src="images/pic07.jpg" alt="" /></a>
-											<h3 class="major">Fusce consequat</h3>
-											<p>Lorem ipsum dolor sit amet, consectetur adipiscing vehicula id nulla dignissim dapibus ultrices.</p>
-											<a href="#" class="special">Learn more</a>
-										</article>
-									</section>
-									<ul class="actions">
-										<li><a href="#" class="button">Browse All</a></li>
-									</ul>
-								</div>
-							</section>
+      <div class="row gy-5 align-items-center">
+        <div class="col-lg-6">
+          <p class="section-label">About the show</p>
+          <h2 class="section-title">Faith &amp; tech,<br />in plain English</h2>
+          <p style="color: var(--mb-muted); line-height: 1.8;">
+            Ministry Bits is a weekly podcast for pastors, ministry leaders, and
+            church volunteers who want to make the most of today's digital tools —
+            without losing sight of what matters most. Each episode brings practical
+            insights, honest conversations, and a healthy dose of curiosity.
+          </p>
+          <p style="color: var(--mb-muted); line-height: 1.8;">
+            Whether you're wrestling with social media strategy, streaming services,
+            or simply trying to send a better email newsletter, there's something
+            here for you.
+          </p>
+        </div>
 
-					</section>
+        <div class="col-lg-6">
+          <div class="row g-4">
+            <div class="col-6">
+              <div class="stat-card">
+                <div class="stat-num">50+</div>
+                <div class="stat-label">Episodes</div>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="stat-card">
+                <div class="stat-num">Weekly</div>
+                <div class="stat-label">New episodes</div>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="stat-card">
+                <div class="stat-num">Free</div>
+                <div class="stat-label">Always &amp; forever</div>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="stat-card">
+                <div class="stat-num">All</div>
+                <div class="stat-label">Major platforms</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
 
-				<!-- Footer -->
-					<section id="footer">
-						<div class="inner">
-							<h2 class="major">Get in touch</h2>
-							<p>Cras mattis ante fermentum, malesuada neque vitae, eleifend erat. Phasellus non pulvinar erat. Fusce tincidunt, nisl eget mattis egestas, purus ipsum consequat orci, sit amet lobortis lorem lacus in tellus. Sed ac elementum arcu. Quisque placerat auctor laoreet.</p>
-							<form method="post" action="#">
-								<div class="fields">
-									<div class="field">
-										<label for="name">Name</label>
-										<input type="text" name="name" id="name" />
-									</div>
-									<div class="field">
-										<label for="email">Email</label>
-										<input type="email" name="email" id="email" />
-									</div>
-									<div class="field">
-										<label for="message">Message</label>
-										<textarea name="message" id="message" rows="4"></textarea>
-									</div>
-								</div>
-								<ul class="actions">
-									<li><input type="submit" value="Send Message" /></li>
-								</ul>
-							</form>
-							<ul class="contact">
-								<li class="icon solid fa-home">
-									Untitled Inc<br />
-									1234 Somewhere Road Suite #2894<br />
-									Nashville, TN 00000-0000
-								</li>
-								<li class="icon solid fa-phone">(000) 000-0000</li>
-								<li class="icon solid fa-envelope"><a href="#">information@untitled.tld</a></li>
-								<li class="icon brands fa-twitter"><a href="#">twitter.com/untitled-tld</a></li>
-								<li class="icon brands fa-facebook-f"><a href="#">facebook.com/untitled-tld</a></li>
-								<li class="icon brands fa-instagram"><a href="#">instagram.com/untitled-tld</a></li>
-							</ul>
-							<ul class="copyright">
-								<li>&copy; Untitled Inc. All rights reserved.</li><li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
-							</ul>
-						</div>
-					</section>
+    </div>
+  </section>
 
-			</div>
+  <!-- ── Episodes ───────────────────────── -->
+  <section id="episodes">
+    <div class="container">
 
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.scrollex.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
+      <div class="text-center mb-5">
+        <p class="section-label">Listen in</p>
+        <h2 class="section-title">Latest Episodes</h2>
+      </div>
 
-	</body>
+      <div class="row g-4">
+
+        <!-- Episode 1 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="episode-card">
+            <p class="ep-number">Ep. 052</p>
+            <h3 class="ep-title">AI in the Pulpit: Tools for Sermon Prep</h3>
+            <p class="ep-desc">
+              We explore how AI writing assistants can support (not replace) the
+              thoughtful work of sermon preparation and pastoral communication.
+            </p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="ep-meta">
+                <span><i class="bi bi-clock"></i>38 min</span>
+                <span><i class="bi bi-calendar3"></i>Mar 18</span>
+              </div>
+              <a href="#" class="btn-play"><i class="bi bi-play-fill"></i>Play</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Episode 2 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="episode-card">
+            <p class="ep-number">Ep. 051</p>
+            <h3 class="ep-title">Church Streaming on Any Budget</h3>
+            <p class="ep-desc">
+              From a smartphone on a tripod to a full multi-camera setup — we break
+              down what you actually need to stream your services well.
+            </p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="ep-meta">
+                <span><i class="bi bi-clock"></i>44 min</span>
+                <span><i class="bi bi-calendar3"></i>Mar 11</span>
+              </div>
+              <a href="#" class="btn-play"><i class="bi bi-play-fill"></i>Play</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Episode 3 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="episode-card">
+            <p class="ep-number">Ep. 050</p>
+            <h3 class="ep-title">Building a Volunteer Tech Team</h3>
+            <p class="ep-desc">
+              How do you recruit, train, and retain volunteers who run your sound,
+              screens, and stream? We share lessons learned the hard way.
+            </p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="ep-meta">
+                <span><i class="bi bi-clock"></i>41 min</span>
+                <span><i class="bi bi-calendar3"></i>Mar 4</span>
+              </div>
+              <a href="#" class="btn-play"><i class="bi bi-play-fill"></i>Play</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Episode 4 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="episode-card">
+            <p class="ep-number">Ep. 049</p>
+            <h3 class="ep-title">Email Newsletters That People Actually Open</h3>
+            <p class="ep-desc">
+              Subject lines, send times, list hygiene — the small tweaks that
+              dramatically improve your church newsletter open rates.
+            </p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="ep-meta">
+                <span><i class="bi bi-clock"></i>33 min</span>
+                <span><i class="bi bi-calendar3"></i>Feb 25</span>
+              </div>
+              <a href="#" class="btn-play"><i class="bi bi-play-fill"></i>Play</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Episode 5 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="episode-card">
+            <p class="ep-number">Ep. 048</p>
+            <h3 class="ep-title">Social Media Without Burning Out</h3>
+            <p class="ep-desc">
+              Sustainable rhythms for posting, engaging, and staying sane — especially
+              when you're a team of one.
+            </p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="ep-meta">
+                <span><i class="bi bi-clock"></i>36 min</span>
+                <span><i class="bi bi-calendar3"></i>Feb 18</span>
+              </div>
+              <a href="#" class="btn-play"><i class="bi bi-play-fill"></i>Play</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Episode 6 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="episode-card">
+            <p class="ep-number">Ep. 047</p>
+            <h3 class="ep-title">Choosing Church Management Software</h3>
+            <p class="ep-desc">
+              ChMS options are overwhelming. We walk through the key questions to
+              ask before you sign a contract (or open your wallet).
+            </p>
+            <div class="d-flex justify-content-between align-items-center">
+              <div class="ep-meta">
+                <span><i class="bi bi-clock"></i>49 min</span>
+                <span><i class="bi bi-calendar3"></i>Feb 11</span>
+              </div>
+              <a href="#" class="btn-play"><i class="bi bi-play-fill"></i>Play</a>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /.row -->
+
+      <div class="text-center mt-5">
+        <a href="#" class="btn btn-outline-mb">
+          <i class="bi bi-collection-play me-2"></i>View All Episodes
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── Subscribe ──────────────────────── -->
+  <section id="subscribe">
+    <div class="container">
+
+      <div class="text-center mb-5">
+        <p class="section-label">Never miss an episode</p>
+        <h2 class="section-title">Listen Anywhere</h2>
+        <p class="mx-auto" style="color: var(--mb-muted); max-width: 500px;">
+          Ministry Bits is available on all major podcast platforms.
+          Subscribe and we'll show up in your feed every week.
+        </p>
+      </div>
+
+      <div class="row g-4 justify-content-center">
+
+        <div class="col-6 col-md-4 col-lg-2">
+          <a href="#" class="platform-card">
+            <span class="platform-icon"><i class="bi bi-apple"></i></span>
+            <div class="platform-name">Apple Podcasts</div>
+            <div class="platform-sub">iOS &amp; macOS</div>
+          </a>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2">
+          <a href="#" class="platform-card">
+            <span class="platform-icon"><i class="bi bi-spotify"></i></span>
+            <div class="platform-name">Spotify</div>
+            <div class="platform-sub">Stream or download</div>
+          </a>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2">
+          <a href="#" class="platform-card">
+            <span class="platform-icon"><i class="bi bi-google"></i></span>
+            <div class="platform-name">Google Podcasts</div>
+            <div class="platform-sub">Android</div>
+          </a>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2">
+          <a href="#" class="platform-card">
+            <span class="platform-icon"><i class="bi bi-youtube"></i></span>
+            <div class="platform-name">YouTube</div>
+            <div class="platform-sub">Video episodes</div>
+          </a>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2">
+          <a href="#" class="platform-card">
+            <span class="platform-icon"><i class="bi bi-rss-fill"></i></span>
+            <div class="platform-name">RSS Feed</div>
+            <div class="platform-sub">Any podcast app</div>
+          </a>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── Footer ─────────────────────────── -->
+  <footer>
+    <div class="container">
+      <div class="row align-items-center gy-3">
+        <div class="col-md-6">
+          <span class="fw-bold text-white">Ministry<span style="color: var(--mb-accent2);">Bits</span></span>
+          &nbsp;&mdash;&nbsp; Tech &amp; Faith, every week.
+        </div>
+        <div class="col-md-6 text-md-end">
+          <div class="social-links d-inline-flex">
+            <a href="#" aria-label="Twitter / X"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+            <a href="#" aria-label="RSS Feed"><i class="bi bi-rss"></i></a>
+          </div>
+        </div>
+      </div>
+      <hr style="border-color: rgba(255,255,255,0.06); margin: 1.25rem 0;" />
+      <p class="mb-0 text-center" style="font-size: 0.8rem;">
+        &copy; <span id="yr"></span> Ministry Bits. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc4s9bIOgUxi8T/jzmcYr1q6eFJFMNh7M2s8UEQkB0F1"
+    crossorigin="anonymous"
+  ></script>
+
+  <script>
+    document.getElementById('yr').textContent = new Date().getFullYear();
+  </script>
+
+</body>
 </html>
